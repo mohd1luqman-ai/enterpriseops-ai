@@ -101,3 +101,7 @@ No benchmark numbers or test-pass claims are included here; run these commands a
 Copy `.env.example` to `.env` for local configuration. `.gitignore` excludes `.env`, local databases, ChromaDB files, logs, and Python environments. Never commit passwords, personal data, tokens intended to be private, or production data.
 
 This is a learning and portfolio prototype. It is not a production-ready or security-certified enterprise system.
+
+## Separate HR workflow reference
+
+See [HR_REFERENCE.md](HR_REFERENCE.md) for the separately implemented JWT/BM25/leave-approval FastAPI demo, Dockerfile and tested scope. Existing CRM/MCP implementation remains unchanged.
