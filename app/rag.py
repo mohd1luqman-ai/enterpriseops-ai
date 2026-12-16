@@ -9,8 +9,8 @@ def chunk_text(text: str, chunk_size: int = 500, overlap: int = 80) -> list[str]
     normalized = " ".join(text.split())
     if not normalized:
         return []
-    if overlap >= chunk_size:
-        raise ValueError("overlap must be less than chunk_size")
+    if chunk_size <= 0 or overlap < 0 or overlap >= chunk_size:
+        raise ValueError("Require chunk_size > 0 and 0 <= overlap < chunk_size")
     chunks: list[str] = []
     step = chunk_size - overlap
     for idx in range(0, len(normalized), step):
@@ -83,10 +83,13 @@ class HybridKnowledgeBase:
         if not query.strip():
             raise ValueError("Search query cannot be empty.")
         where_filter = {"category": category} if category else None
+        count = self.collection.count()
+        if count == 0:
+            return {"grounded": False, "reason": "Knowledge base is empty.", "sources": []}
         raw = self._retry(
             lambda: self.collection.query(
                 query_texts=[query],
-                n_results=max(top_k * 3, 6),
+                n_results=min(count, max(top_k * 3, 6)),
                 where=where_filter,
                 include=["documents", "metadatas", "distances"],
             )

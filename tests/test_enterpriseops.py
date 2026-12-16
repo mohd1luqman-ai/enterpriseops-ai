@@ -78,6 +78,10 @@ def test_approval_workflow_and_self_approval_block(client: TestClient):
     assert apr_resp.status_code == 200
     approval_id = apr_resp.json()["approval_id"]
 
+    # Analyst lacks approval rights; requesting manager cannot self-approve.
+    denied = client.post(f"/approvals/{approval_id}/approve", headers=analyst_headers)
+    assert denied.status_code == 403
+
     # Same actor cannot approve their own request
     self_approve = client.post(f"/approvals/{approval_id}/approve", headers=manager_headers)
     assert self_approve.status_code == 400
