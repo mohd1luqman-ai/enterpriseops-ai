@@ -1,0 +1,22 @@
+[
+["I lose my progress every time the EHR locks up","SOP-001"],
+["The scan list is there but images won't open on PACS","SOP-002"],
+["HL7 transfer notifications are running an hour behind","SOP-003"],
+["Can't get the drug dispenser drawer to release","SOP-004"],
+["Monitor in intensive care keeps dropping off the network","SOP-005"],
+["Staff card fails at the Imprivata station","SOP-006"],
+["Chemistry analyzer finished but no results arrived","SOP-007"],
+["Malware detected on reception computer","SOP-008"],
+["Surgeon lost the display during a procedure","SOP-009"],
+["Barcode only covers half of each band","SOP-010"],
+["Patient cannot hear me in the online visit","SOP-011"],
+["Remote clinician has an expired VPN credential","SOP-012"],
+["Order set routed to the incorrect floor","SOP-013"],
+["How can I test recovery of the database copy","SOP-014"],
+["Nurse call light comes on five minutes late","SOP-015"],
+["Scanned records have unreadable text","SOP-016"],
+["How do I apply for training",null],
+["Is the staff shuttle delayed",null],
+["Update my email signature",null],
+["Can I expense a taxi",null]
+]

@@ -105,3 +105,8 @@ This is a learning and portfolio prototype. It is not a production-ready or secu
 ## Separate HR workflow reference
 
 See [HR_REFERENCE.md](HR_REFERENCE.md) for the separately implemented JWT/BM25/leave-approval FastAPI demo, Dockerfile and tested scope. Existing CRM/MCP implementation remains unchanged.
+
+
+## Applied AI portfolio lab
+
+[CareDesk and StrataChart](portfolio-lab/README.md) are separate Python reference projects. Explore [the interactive portfolio](https://mohammed-luqman-ai-lab.proudcamel8193.chatgpt.site) or run the 71 tests from `portfolio-lab` with Python 3.12. The demo builds its own fictional accounts and tickets locally. [Verification workflow](.github/workflows/portfolio-lab.yml).

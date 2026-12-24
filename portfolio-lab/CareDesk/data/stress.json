@@ -1,0 +1,747 @@
+{
+  "summary": {
+    "bm25": {
+      "queries": 96,
+      "recall_at_1": 0.875,
+      "recall_at_3": 0.9479,
+      "mrr": 0.9115
+    },
+    "tfidf": {
+      "queries": 96,
+      "recall_at_1": 0.875,
+      "recall_at_3": 0.9479,
+      "mrr": 0.9115
+    },
+    "hybrid_rrf": {
+      "queries": 96,
+      "recall_at_1": 0.875,
+      "recall_at_3": 0.9479,
+      "mrr": 0.9115
+    },
+    "total": 120,
+    "rejected": 13,
+    "unrelated": 24
+  },
+  "rows": [
+    {
+      "query": "EHR is frozen after login",
+      "expected": "SOP-001",
+      "first": "SOP-001",
+      "rank": 1
+    },
+    {
+      "query": "Charting session times out during rounds",
+      "expected": "SOP-001",
+      "first": "SOP-001",
+      "rank": 1
+    },
+    {
+      "query": "Clinical session stuck on save",
+      "expected": "SOP-001",
+      "first": "SOP-001",
+      "rank": 1
+    },
+    {
+      "query": "Timeout while editing EHR records",
+      "expected": "SOP-001",
+      "first": "SOP-001",
+      "rank": 1
+    },
+    {
+      "query": "My patient chart hangs every hour",
+      "expected": "SOP-001",
+      "first": "SOP-001",
+      "rank": 1
+    },
+    {
+      "query": "Cannot unfreeze electronic chart",
+      "expected": "SOP-001",
+      "first": "SOP-001",
+      "rank": 1
+    },
+    {
+      "query": "Radiology viewer will not open DICOM files",
+      "expected": "SOP-002",
+      "first": "SOP-002",
+      "rank": 1
+    },
+    {
+      "query": "PACS images show an empty window",
+      "expected": "SOP-002",
+      "first": "SOP-002",
+      "rank": 1
+    },
+    {
+      "query": "Failed image load in radiology",
+      "expected": "SOP-002",
+      "first": "SOP-002",
+      "rank": 1
+    },
+    {
+      "query": "Yesterday's xray missing in viewer",
+      "expected": "SOP-002",
+      "first": "SOP-002",
+      "rank": 1
+    },
+    {
+      "query": "DICOM study fails to render",
+      "expected": "SOP-002",
+      "first": "SOP-002",
+      "rank": 1
+    },
+    {
+      "query": "CT images stuck loading in PACS",
+      "expected": "SOP-002",
+      "first": "SOP-002",
+      "rank": 1
+    },
+    {
+      "query": "HL7 feed delay after admission",
+      "expected": "SOP-003",
+      "first": "SOP-003",
+      "rank": 1
+    },
+    {
+      "query": "ADT messages building up",
+      "expected": "SOP-003",
+      "first": "SOP-003",
+      "rank": 1
+    },
+    {
+      "query": "Ward transfer stuck in interface queue",
+      "expected": "SOP-003",
+      "first": "SOP-003",
+      "rank": 1
+    },
+    {
+      "query": "Admissions not updating on receiving system",
+      "expected": "SOP-003",
+      "first": "SOP-003",
+      "rank": 1
+    },
+    {
+      "query": "Delayed HL7 discharge updates",
+      "expected": "SOP-003",
+      "first": "SOP-003",
+      "rank": 1
+    },
+    {
+      "query": "Integration backlog for patient transfers",
+      "expected": "SOP-003",
+      "first": "SOP-003",
+      "rank": 1
+    },
+    {
+      "query": "Locked out of medication cabinet",
+      "expected": "SOP-004",
+      "first": "SOP-004",
+      "rank": 1
+    },
+    {
+      "query": "Drug dispensing station jammed",
+      "expected": "SOP-004",
+      "first": "SOP-004",
+      "rank": 1
+    },
+    {
+      "query": "Pharmacy drawer won't unlock",
+      "expected": "SOP-004",
+      "first": "SOP-004",
+      "rank": 1
+    },
+    {
+      "query": "Medication dispensing cabinet access failure",
+      "expected": "SOP-004",
+      "first": "SOP-004",
+      "rank": 1
+    },
+    {
+      "query": "Cannot get meds out of machine",
+      "expected": "SOP-004",
+      "first": "SOP-004",
+      "rank": 1
+    },
+    {
+      "query": "Locked dispenser on ward",
+      "expected": "SOP-004",
+      "first": "SOP-004",
+      "rank": 1
+    },
+    {
+      "query": "ICU bedside monitor lost wifi",
+      "expected": "SOP-005",
+      "first": "SOP-005",
+      "rank": 1
+    },
+    {
+      "query": "Telemetry drops out every evening",
+      "expected": "SOP-005",
+      "first": "SOP-005",
+      "rank": 1
+    },
+    {
+      "query": "Bedside network disconnects",
+      "expected": "SOP-005",
+      "first": "SOP-005",
+      "rank": 1
+    },
+    {
+      "query": "ICU wireless signal keeps failing",
+      "expected": "SOP-005",
+      "first": "SOP-005",
+      "rank": 1
+    },
+    {
+      "query": "Vital signs monitor offline again",
+      "expected": "SOP-005",
+      "first": "SOP-005",
+      "rank": 1
+    },
+    {
+      "query": "Intermittent telemetry feed at bed six",
+      "expected": "SOP-005",
+      "first": "SOP-005",
+      "rank": 1
+    },
+    {
+      "query": "Imprivata login rejected my badge",
+      "expected": "SOP-006",
+      "first": "SOP-006",
+      "rank": 1
+    },
+    {
+      "query": "Tap reader flashes red",
+      "expected": "SOP-006",
+      "first": "SOP-006",
+      "rank": 1
+    },
+    {
+      "query": "Cannot use badge authentication",
+      "expected": "SOP-006",
+      "first": "SOP-006",
+      "rank": 1
+    },
+    {
+      "query": "Hospital ID card fails to sign in",
+      "expected": "SOP-006",
+      "first": "SOP-010",
+      "rank": null
+    },
+    {
+      "query": "Imprivata reader not responding",
+      "expected": "SOP-006",
+      "first": "SOP-006",
+      "rank": 1
+    },
+    {
+      "query": "Tap and go station fails",
+      "expected": "SOP-006",
+      "first": "SOP-006",
+      "rank": 1
+    },
+    {
+      "query": "LIS has no analyzer output",
+      "expected": "SOP-007",
+      "first": "SOP-007",
+      "rank": 1
+    },
+    {
+      "query": "Lab results sitting in outbound queue",
+      "expected": "SOP-007",
+      "first": "SOP-007",
+      "rank": 1
+    },
+    {
+      "query": "Analyzer transfer stalled in laboratory",
+      "expected": "SOP-007",
+      "first": "SOP-007",
+      "rank": 1
+    },
+    {
+      "query": "LIS results stuck since noon",
+      "expected": "SOP-007",
+      "first": "SOP-007",
+      "rank": 1
+    },
+    {
+      "query": "Blood test data missing in LIS",
+      "expected": "SOP-007",
+      "first": "SOP-007",
+      "rank": 1
+    },
+    {
+      "query": "Instrument results never reached lab system",
+      "expected": "SOP-007",
+      "first": "SOP-007",
+      "rank": 1
+    },
+    {
+      "query": "Malware alert at admitting desk",
+      "expected": "SOP-008",
+      "first": "SOP-008",
+      "rank": 1
+    },
+    {
+      "query": "Workstation has a ransomware pop up",
+      "expected": "SOP-008",
+      "first": "SOP-008",
+      "rank": 1
+    },
+    {
+      "query": "Security suspects malware on PC",
+      "expected": "SOP-008",
+      "first": "SOP-008",
+      "rank": 1
+    },
+    {
+      "query": "Computer demanding payment for files",
+      "expected": "SOP-008",
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Suspicious encrypted files on workstation",
+      "expected": "SOP-008",
+      "first": "SOP-008",
+      "rank": 1
+    },
+    {
+      "query": "Ransom message on desktop",
+      "expected": "SOP-008",
+      "first": "SOP-008",
+      "rank": 1
+    },
+    {
+      "query": "Surgical display lost video",
+      "expected": "SOP-009",
+      "first": "SOP-009",
+      "rank": 1
+    },
+    {
+      "query": "Operating room switch shows black screen",
+      "expected": "SOP-009",
+      "first": "SOP-009",
+      "rank": 1
+    },
+    {
+      "query": "Theatre monitor has no signal",
+      "expected": "SOP-009",
+      "first": "SOP-005",
+      "rank": 2
+    },
+    {
+      "query": "Video routing problem during surgery",
+      "expected": "SOP-009",
+      "first": "SOP-009",
+      "rank": 1
+    },
+    {
+      "query": "No image from surgical camera",
+      "expected": "SOP-009",
+      "first": "SOP-011",
+      "rank": 2
+    },
+    {
+      "query": "Blank display in operating room",
+      "expected": "SOP-009",
+      "first": "SOP-009",
+      "rank": 1
+    },
+    {
+      "query": "Wristband barcode starts too far left",
+      "expected": "SOP-010",
+      "first": "SOP-010",
+      "rank": 1
+    },
+    {
+      "query": "Misaligned printer for patient bands",
+      "expected": "SOP-010",
+      "first": "SOP-010",
+      "rank": 1
+    },
+    {
+      "query": "Bracelet labels not centred",
+      "expected": "SOP-010",
+      "first": "SOP-010",
+      "rank": 1
+    },
+    {
+      "query": "Hospital wristband printer cuts off code",
+      "expected": "SOP-010",
+      "first": "SOP-010",
+      "rank": 1
+    },
+    {
+      "query": "Patient band barcode unreadable",
+      "expected": "SOP-010",
+      "first": "SOP-004",
+      "rank": 2
+    },
+    {
+      "query": "Crooked wristband printout",
+      "expected": "SOP-010",
+      "first": "SOP-010",
+      "rank": 1
+    },
+    {
+      "query": "Telehealth camera unavailable",
+      "expected": "SOP-011",
+      "first": "SOP-011",
+      "rank": 1
+    },
+    {
+      "query": "Video consult has no sound",
+      "expected": "SOP-011",
+      "first": "SOP-009",
+      "rank": 2
+    },
+    {
+      "query": "Remote visit microphone failing",
+      "expected": "SOP-011",
+      "first": "SOP-012",
+      "rank": 2
+    },
+    {
+      "query": "Outpatient telehealth audio distorted",
+      "expected": "SOP-011",
+      "first": "SOP-011",
+      "rank": 1
+    },
+    {
+      "query": "Webcam unavailable during virtual consultation",
+      "expected": "SOP-011",
+      "first": "SOP-011",
+      "rank": 1
+    },
+    {
+      "query": "Patient cannot hear video call",
+      "expected": "SOP-011",
+      "first": "SOP-009",
+      "rank": 2
+    },
+    {
+      "query": "Remote VPN token rejected",
+      "expected": "SOP-012",
+      "first": "SOP-012",
+      "rank": 1
+    },
+    {
+      "query": "Clinician cannot authenticate from home",
+      "expected": "SOP-012",
+      "first": "SOP-012",
+      "rank": 1
+    },
+    {
+      "query": "On call access expired after token reset",
+      "expected": "SOP-012",
+      "first": "SOP-012",
+      "rank": 1
+    },
+    {
+      "query": "VPN fails after changing device",
+      "expected": "SOP-012",
+      "first": "SOP-012",
+      "rank": 1
+    },
+    {
+      "query": "Remote access token no longer valid",
+      "expected": "SOP-012",
+      "first": "SOP-012",
+      "rank": 1
+    },
+    {
+      "query": "Cannot connect to VPN off site",
+      "expected": "SOP-012",
+      "first": "SOP-012",
+      "rank": 1
+    },
+    {
+      "query": "Clinical orders print in another unit",
+      "expected": "SOP-013",
+      "first": "SOP-013",
+      "rank": 1
+    },
+    {
+      "query": "EHR order printer routing issue",
+      "expected": "SOP-013",
+      "first": "SOP-013",
+      "rank": 1
+    },
+    {
+      "query": "Prescription sent to incorrect printer",
+      "expected": "SOP-013",
+      "first": "SOP-013",
+      "rank": 1
+    },
+    {
+      "query": "Order set lands at wrong desk",
+      "expected": "SOP-013",
+      "first": "SOP-013",
+      "rank": 1
+    },
+    {
+      "query": "Orders going to old ward printer",
+      "expected": "SOP-013",
+      "first": "SOP-013",
+      "rank": 1
+    },
+    {
+      "query": "Clinical printer destination incorrect",
+      "expected": "SOP-013",
+      "first": "SOP-013",
+      "rank": 1
+    },
+    {
+      "query": "Restore last database backup",
+      "expected": "SOP-014",
+      "first": "SOP-014",
+      "rank": 1
+    },
+    {
+      "query": "How to verify our backup copy",
+      "expected": "SOP-014",
+      "first": "SOP-014",
+      "rank": 1
+    },
+    {
+      "query": "Database disaster recovery drill",
+      "expected": "SOP-014",
+      "first": "SOP-014",
+      "rank": 1
+    },
+    {
+      "query": "Check integrity of restored database",
+      "expected": "SOP-014",
+      "first": "SOP-014",
+      "rank": 1
+    },
+    {
+      "query": "Recover backup after storage failure",
+      "expected": "SOP-014",
+      "first": "SOP-012",
+      "rank": 2
+    },
+    {
+      "query": "Schedule a test restore",
+      "expected": "SOP-014",
+      "first": "SOP-014",
+      "rank": 1
+    },
+    {
+      "query": "Nurse call alert reaches phone late",
+      "expected": "SOP-015",
+      "first": "SOP-015",
+      "rank": 1
+    },
+    {
+      "query": "Bedside call button notification delayed",
+      "expected": "SOP-015",
+      "first": "SOP-015",
+      "rank": 1
+    },
+    {
+      "query": "Nurse alerts have high latency",
+      "expected": "SOP-015",
+      "first": "SOP-015",
+      "rank": 1
+    },
+    {
+      "query": "Nurse call integration lag",
+      "expected": "SOP-015",
+      "first": "SOP-015",
+      "rank": 1
+    },
+    {
+      "query": "Call bell delay on ward",
+      "expected": "SOP-015",
+      "first": "SOP-015",
+      "rank": 1
+    },
+    {
+      "query": "Patient assistance button is slow",
+      "expected": "SOP-015",
+      "first": "SOP-001",
+      "rank": null
+    },
+    {
+      "query": "OCR fails on patient records",
+      "expected": "SOP-016",
+      "first": "SOP-016",
+      "rank": 1
+    },
+    {
+      "query": "Health records scanner omits sheets",
+      "expected": "SOP-016",
+      "first": "SOP-016",
+      "rank": 1
+    },
+    {
+      "query": "Scanned documents unreadable",
+      "expected": "SOP-016",
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Scanner not ingesting paper notes",
+      "expected": "SOP-016",
+      "first": "SOP-016",
+      "rank": 1
+    },
+    {
+      "query": "Document upload failed after OCR",
+      "expected": "SOP-016",
+      "first": "SOP-016",
+      "rank": 1
+    },
+    {
+      "query": "Missing pages in scanned record",
+      "expected": "SOP-016",
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "What time is lunch",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Staff accommodation rates",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Swap my Saturday shift",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Payroll tax form",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Order a new office chair",
+      "expected": null,
+      "first": "SOP-013",
+      "rank": null
+    },
+    {
+      "query": "Book a staff video conference",
+      "expected": null,
+      "first": "SOP-009",
+      "rank": null
+    },
+    {
+      "query": "Camera bag reimbursement",
+      "expected": null,
+      "first": "SOP-011",
+      "rank": null
+    },
+    {
+      "query": "Lost my parking badge",
+      "expected": null,
+      "first": "SOP-006",
+      "rank": null
+    },
+    {
+      "query": "Which printer paper should I buy",
+      "expected": null,
+      "first": "SOP-010",
+      "rank": null
+    },
+    {
+      "query": "Can I order coffee",
+      "expected": null,
+      "first": "SOP-013",
+      "rank": null
+    },
+    {
+      "query": "Show me training dates",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "How many vacation days remain",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Change my personal address",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Is there a bus to the airport",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Reserve an operating room for Friday",
+      "expected": null,
+      "first": "SOP-009",
+      "rank": null
+    },
+    {
+      "query": "Get a copy of my payslip",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Who is the nurse on duty",
+      "expected": null,
+      "first": "SOP-015",
+      "rank": null
+    },
+    {
+      "query": "Tell me the weather",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "What is the visitor policy on weekends",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Where can I buy a fitness wristband",
+      "expected": null,
+      "first": "SOP-010",
+      "rank": null
+    },
+    {
+      "query": "Change the background image on my phone",
+      "expected": null,
+      "first": "SOP-015",
+      "rank": null
+    },
+    {
+      "query": "Is the laboratory hiring",
+      "expected": null,
+      "first": "SOP-007",
+      "rank": null
+    },
+    {
+      "query": "How do I claim travel expenses",
+      "expected": null,
+      "first": null,
+      "rank": null
+    },
+    {
+      "query": "Where is the reception desk",
+      "expected": null,
+      "first": null,
+      "rank": null
+    }
+  ]
+}

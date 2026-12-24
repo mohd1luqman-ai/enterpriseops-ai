@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+*.db-shm
+*.db-wal
+local.db*
+telco_churn*.csv
+*.db
+CareDesk/data/tickets*.csv
+CareDesk/data/staff*.csv

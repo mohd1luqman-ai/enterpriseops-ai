@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' wss://stream.binance.com:9443 https://api.binance.com;">
+  <title>StrataChart v4.3</title>
+</head>
+<body>
+  <header id="status-bar" aria-live="polite"></header>
+  <canvas id="sc-chart" width="1200" height="480"></canvas>
+  <script type="module" src="./safe_renderer.js"></script>
+</body>
+</html>

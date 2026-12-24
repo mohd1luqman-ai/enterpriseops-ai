@@ -1,0 +1,59 @@
+{
+  "environment": "Python 3.10.16 sandbox (single-threaded synthetic replay; non-production hardware)",
+  "measured_at_utc": "2026-12-24T15:59:00.797320+00:00",
+  "ingest_benchmarks": {
+    "10k": {
+      "p50_us": 3.82,
+      "p95_us": 5.060499999999999,
+      "p99_us": 8.251399999999999,
+      "max_us": 40.232,
+      "mean_us": 4.087453,
+      "n_events": 10000,
+      "elapsed_s": 0.0799,
+      "events_per_sec": 125197.9,
+      "sample_stride": 5
+    },
+    "100k": {
+      "p50_us": 4.09,
+      "p95_us": 6.42005,
+      "p99_us": 10.220600000000013,
+      "max_us": 33.698,
+      "mean_us": 4.5024695999999995,
+      "n_events": 100000,
+      "elapsed_s": 0.8331,
+      "events_per_sec": 120029.8,
+      "sample_stride": 20
+    },
+    "500k": {
+      "p50_us": 4.259,
+      "p95_us": 5.910100000000001,
+      "p99_us": 7.02802,
+      "max_us": 24.129,
+      "mean_us": 4.5221738,
+      "n_events": 500000,
+      "elapsed_s": 4.1258,
+      "events_per_sec": 121188.9,
+      "sample_stride": 100
+    }
+  },
+  "decimation_100k_to_1200_bars_ms": 0.262,
+  "decimated_output_bars": 1200,
+  "journal_500_recovery": {
+    "valid_records": 500,
+    "corrupt_skipped": 1,
+    "last_seq": 499,
+    "replay_sha256": "57a984b340a36bf2f4901a9400b0752027daf017791aa5722c7f16c2720d16f6"
+  },
+  "ohlcv_parity_10h_from_10k_trades": {
+    "parity_ok": true,
+    "bars_matched": 11,
+    "missing_in_computed": 0,
+    "missing_in_reference": 0,
+    "tolerance_mismatches": 0,
+    "ohlc_invariant_violations": 0,
+    "max_abs_price_diff": 0.0,
+    "max_abs_vol_diff": 0.0,
+    "price_tol": 1e-08,
+    "vol_tol": 1e-06
+  }
+}

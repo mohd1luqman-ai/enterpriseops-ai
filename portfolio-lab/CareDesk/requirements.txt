@@ -1,0 +1,7 @@
+fastapi>=0.141
+pydantic>=2.13
+streamlit>=1.40
+cryptography>=46.0
+pandas>=2.0
+uvicorn>=0.30
+httpx>=0.28,<1

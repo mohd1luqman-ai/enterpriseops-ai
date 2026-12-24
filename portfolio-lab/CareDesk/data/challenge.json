@@ -1,0 +1,202 @@
+[
+  [
+    "charting app kicks me out mid note",
+    "SOP-001"
+  ],
+  [
+    "epic freezes after opening chart",
+    "SOP-001"
+  ],
+  [
+    "session hangs but PACS works",
+    "SOP-001"
+  ],
+  [
+    "CT scans are black in viewer",
+    "SOP-002"
+  ],
+  [
+    "DICOM images never load after sign in",
+    "SOP-002"
+  ],
+  [
+    "can't open an MRI in radiology",
+    "SOP-002"
+  ],
+  [
+    "new admissions missing from downstream systems",
+    "SOP-003"
+  ],
+  [
+    "ADT messages stuck since shift change",
+    "SOP-003"
+  ],
+  [
+    "patient transfers delayed on interface",
+    "SOP-003"
+  ],
+  [
+    "meds drawer won't unlock",
+    "SOP-004"
+  ],
+  [
+    "pharmacy cabinet locked after badge tap",
+    "SOP-004"
+  ],
+  [
+    "Pyxis refuses login",
+    "SOP-004"
+  ],
+  [
+    "bedside monitors lose wireless connection",
+    "SOP-005"
+  ],
+  [
+    "ICU telemetry intermittent not nurse call",
+    "SOP-005"
+  ],
+  [
+    "vitals disappear whenever wifi drops",
+    "SOP-005"
+  ],
+  [
+    "tap badge twice still signed out",
+    "SOP-006"
+  ],
+  [
+    "Imprivata reader light is off",
+    "SOP-006"
+  ],
+  [
+    "single sign on badge won't scan",
+    "SOP-006"
+  ],
+  [
+    "blood test results stuck in analyzer",
+    "SOP-007"
+  ],
+  [
+    "LIS queue growing after restart",
+    "SOP-007"
+  ],
+  [
+    "lab values missing from chart",
+    "SOP-007"
+  ],
+  [
+    "files renamed ransom note on PC",
+    "SOP-008"
+  ],
+  [
+    "workstation malware warning",
+    "SOP-008"
+  ],
+  [
+    "desktop suddenly shows encrypted folders",
+    "SOP-008"
+  ],
+  [
+    "theatre screen blank during case",
+    "SOP-009"
+  ],
+  [
+    "OR surgical video lost after source change",
+    "SOP-009"
+  ],
+  [
+    "no picture on operating room monitor",
+    "SOP-009"
+  ],
+  [
+    "patient bracelet labels shifted sideways",
+    "SOP-010"
+  ],
+  [
+    "zebra prints crooked barcodes",
+    "SOP-010"
+  ],
+  [
+    "wristband comes out off centre",
+    "SOP-010"
+  ],
+  [
+    "virtual appointment has no microphone",
+    "SOP-011"
+  ],
+  [
+    "telehealth patient can't see doctor",
+    "SOP-011"
+  ],
+  [
+    "on call doctor cannot connect from home",
+    "SOP-012"
+  ],
+  [
+    "VPN rejects token after phone change",
+    "SOP-012"
+  ],
+  [
+    "clinical order sent to wrong printer",
+    "SOP-013"
+  ],
+  [
+    "prescription prints on another ward",
+    "SOP-013"
+  ],
+  [
+    "can we recover yesterday's database",
+    "SOP-014"
+  ],
+  [
+    "backup restore rehearsal failed",
+    "SOP-014"
+  ],
+  [
+    "bed button takes ages to ring",
+    "SOP-015"
+  ],
+  [
+    "nurse call alert delayed in ICU",
+    "SOP-015"
+  ],
+  [
+    "paper records imported as gibberish",
+    "SOP-016"
+  ],
+  [
+    "OCR drops pages from scanner",
+    "SOP-016"
+  ],
+  [
+    "cafeteria lunch menu",
+    null
+  ],
+  [
+    "where is staff parking",
+    null
+  ],
+  [
+    "annual leave balance",
+    null
+  ],
+  [
+    "book a meeting room",
+    null
+  ],
+  [
+    "replace my uniform",
+    null
+  ],
+  [
+    "reset payroll password",
+    null
+  ],
+  [
+    "train timetable",
+    null
+  ],
+  [
+    "weather tomorrow",
+    null
+  ]
+]

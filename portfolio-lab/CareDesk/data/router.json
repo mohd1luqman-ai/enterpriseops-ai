@@ -1,0 +1,942 @@
+{
+  "stress_dev": {
+    "stats": {
+      "original": {
+        "correct": 84,
+        "rejected": 13
+      },
+      "routed": {
+        "correct": 84,
+        "rejected": 24
+      }
+    },
+    "rows": [
+      {
+        "query": "EHR is frozen after login",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "Charting session times out during rounds",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "Clinical session stuck on save",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "Timeout while editing EHR records",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "My patient chart hangs every hour",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "Cannot unfreeze electronic chart",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "Radiology viewer will not open DICOM files",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "PACS images show an empty window",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "Failed image load in radiology",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "Yesterday's xray missing in viewer",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "DICOM study fails to render",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "CT images stuck loading in PACS",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "HL7 feed delay after admission",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "ADT messages building up",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "Ward transfer stuck in interface queue",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "Admissions not updating on receiving system",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "Delayed HL7 discharge updates",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "Integration backlog for patient transfers",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "Locked out of medication cabinet",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Drug dispensing station jammed",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Pharmacy drawer won't unlock",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Medication dispensing cabinet access failure",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Cannot get meds out of machine",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Locked dispenser on ward",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "ICU bedside monitor lost wifi",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Telemetry drops out every evening",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Bedside network disconnects",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "ICU wireless signal keeps failing",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Vital signs monitor offline again",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Intermittent telemetry feed at bed six",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Imprivata login rejected my badge",
+        "expected": "SOP-006",
+        "original": "SOP-006",
+        "routed": "SOP-006"
+      },
+      {
+        "query": "Tap reader flashes red",
+        "expected": "SOP-006",
+        "original": "SOP-006",
+        "routed": "SOP-006"
+      },
+      {
+        "query": "Cannot use badge authentication",
+        "expected": "SOP-006",
+        "original": "SOP-006",
+        "routed": "SOP-006"
+      },
+      {
+        "query": "Hospital ID card fails to sign in",
+        "expected": "SOP-006",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Imprivata reader not responding",
+        "expected": "SOP-006",
+        "original": "SOP-006",
+        "routed": "SOP-006"
+      },
+      {
+        "query": "Tap and go station fails",
+        "expected": "SOP-006",
+        "original": "SOP-006",
+        "routed": "SOP-006"
+      },
+      {
+        "query": "LIS has no analyzer output",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "Lab results sitting in outbound queue",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "Analyzer transfer stalled in laboratory",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "LIS results stuck since noon",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "Blood test data missing in LIS",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "Instrument results never reached lab system",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "Malware alert at admitting desk",
+        "expected": "SOP-008",
+        "original": "SOP-008",
+        "routed": "SOP-008"
+      },
+      {
+        "query": "Workstation has a ransomware pop up",
+        "expected": "SOP-008",
+        "original": "SOP-008",
+        "routed": "SOP-008"
+      },
+      {
+        "query": "Security suspects malware on PC",
+        "expected": "SOP-008",
+        "original": "SOP-008",
+        "routed": "SOP-008"
+      },
+      {
+        "query": "Computer demanding payment for files",
+        "expected": "SOP-008",
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Suspicious encrypted files on workstation",
+        "expected": "SOP-008",
+        "original": "SOP-008",
+        "routed": "SOP-008"
+      },
+      {
+        "query": "Ransom message on desktop",
+        "expected": "SOP-008",
+        "original": "SOP-008",
+        "routed": "SOP-008"
+      },
+      {
+        "query": "Surgical display lost video",
+        "expected": "SOP-009",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Operating room switch shows black screen",
+        "expected": "SOP-009",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Theatre monitor has no signal",
+        "expected": "SOP-009",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Video routing problem during surgery",
+        "expected": "SOP-009",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "No image from surgical camera",
+        "expected": "SOP-009",
+        "original": "SOP-011",
+        "routed": "SOP-011"
+      },
+      {
+        "query": "Blank display in operating room",
+        "expected": "SOP-009",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Wristband barcode starts too far left",
+        "expected": "SOP-010",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Misaligned printer for patient bands",
+        "expected": "SOP-010",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Bracelet labels not centred",
+        "expected": "SOP-010",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Hospital wristband printer cuts off code",
+        "expected": "SOP-010",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Patient band barcode unreadable",
+        "expected": "SOP-010",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Crooked wristband printout",
+        "expected": "SOP-010",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Telehealth camera unavailable",
+        "expected": "SOP-011",
+        "original": "SOP-011",
+        "routed": "SOP-011"
+      },
+      {
+        "query": "Video consult has no sound",
+        "expected": "SOP-011",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Remote visit microphone failing",
+        "expected": "SOP-011",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Outpatient telehealth audio distorted",
+        "expected": "SOP-011",
+        "original": "SOP-011",
+        "routed": "SOP-011"
+      },
+      {
+        "query": "Webcam unavailable during virtual consultation",
+        "expected": "SOP-011",
+        "original": "SOP-011",
+        "routed": "SOP-011"
+      },
+      {
+        "query": "Patient cannot hear video call",
+        "expected": "SOP-011",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Remote VPN token rejected",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Clinician cannot authenticate from home",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "On call access expired after token reset",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "VPN fails after changing device",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Remote access token no longer valid",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Cannot connect to VPN off site",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Clinical orders print in another unit",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "EHR order printer routing issue",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "Prescription sent to incorrect printer",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "Order set lands at wrong desk",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "Orders going to old ward printer",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "Clinical printer destination incorrect",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "Restore last database backup",
+        "expected": "SOP-014",
+        "original": "SOP-014",
+        "routed": "SOP-014"
+      },
+      {
+        "query": "How to verify our backup copy",
+        "expected": "SOP-014",
+        "original": "SOP-014",
+        "routed": "SOP-014"
+      },
+      {
+        "query": "Database disaster recovery drill",
+        "expected": "SOP-014",
+        "original": "SOP-014",
+        "routed": "SOP-014"
+      },
+      {
+        "query": "Check integrity of restored database",
+        "expected": "SOP-014",
+        "original": "SOP-014",
+        "routed": "SOP-014"
+      },
+      {
+        "query": "Recover backup after storage failure",
+        "expected": "SOP-014",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Schedule a test restore",
+        "expected": "SOP-014",
+        "original": "SOP-014",
+        "routed": "SOP-014"
+      },
+      {
+        "query": "Nurse call alert reaches phone late",
+        "expected": "SOP-015",
+        "original": "SOP-015",
+        "routed": "SOP-015"
+      },
+      {
+        "query": "Bedside call button notification delayed",
+        "expected": "SOP-015",
+        "original": "SOP-015",
+        "routed": "SOP-015"
+      },
+      {
+        "query": "Nurse alerts have high latency",
+        "expected": "SOP-015",
+        "original": "SOP-015",
+        "routed": "SOP-015"
+      },
+      {
+        "query": "Nurse call integration lag",
+        "expected": "SOP-015",
+        "original": "SOP-015",
+        "routed": "SOP-015"
+      },
+      {
+        "query": "Call bell delay on ward",
+        "expected": "SOP-015",
+        "original": "SOP-015",
+        "routed": "SOP-015"
+      },
+      {
+        "query": "Patient assistance button is slow",
+        "expected": "SOP-015",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "OCR fails on patient records",
+        "expected": "SOP-016",
+        "original": "SOP-016",
+        "routed": "SOP-016"
+      },
+      {
+        "query": "Health records scanner omits sheets",
+        "expected": "SOP-016",
+        "original": "SOP-016",
+        "routed": "SOP-016"
+      },
+      {
+        "query": "Scanned documents unreadable",
+        "expected": "SOP-016",
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Scanner not ingesting paper notes",
+        "expected": "SOP-016",
+        "original": "SOP-016",
+        "routed": "SOP-016"
+      },
+      {
+        "query": "Document upload failed after OCR",
+        "expected": "SOP-016",
+        "original": "SOP-016",
+        "routed": "SOP-016"
+      },
+      {
+        "query": "Missing pages in scanned record",
+        "expected": "SOP-016",
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "What time is lunch",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Staff accommodation rates",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Swap my Saturday shift",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Payroll tax form",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Order a new office chair",
+        "expected": null,
+        "original": "SOP-013",
+        "routed": null
+      },
+      {
+        "query": "Book a staff video conference",
+        "expected": null,
+        "original": "SOP-009",
+        "routed": null
+      },
+      {
+        "query": "Camera bag reimbursement",
+        "expected": null,
+        "original": "SOP-011",
+        "routed": null
+      },
+      {
+        "query": "Lost my parking badge",
+        "expected": null,
+        "original": "SOP-006",
+        "routed": null
+      },
+      {
+        "query": "Which printer paper should I buy",
+        "expected": null,
+        "original": "SOP-010",
+        "routed": null
+      },
+      {
+        "query": "Can I order coffee",
+        "expected": null,
+        "original": "SOP-013",
+        "routed": null
+      },
+      {
+        "query": "Show me training dates",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "How many vacation days remain",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Change my personal address",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Is there a bus to the airport",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Reserve an operating room for Friday",
+        "expected": null,
+        "original": "SOP-009",
+        "routed": null
+      },
+      {
+        "query": "Get a copy of my payslip",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Who is the nurse on duty",
+        "expected": null,
+        "original": "SOP-015",
+        "routed": null
+      },
+      {
+        "query": "Tell me the weather",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "What is the visitor policy on weekends",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Where can I buy a fitness wristband",
+        "expected": null,
+        "original": "SOP-010",
+        "routed": null
+      },
+      {
+        "query": "Change the background image on my phone",
+        "expected": null,
+        "original": "SOP-015",
+        "routed": null
+      },
+      {
+        "query": "Is the laboratory hiring",
+        "expected": null,
+        "original": "SOP-007",
+        "routed": null
+      },
+      {
+        "query": "How do I claim travel expenses",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Where is the reception desk",
+        "expected": null,
+        "original": null,
+        "routed": null
+      }
+    ]
+  },
+  "followup": {
+    "stats": {
+      "original": {
+        "correct": 16,
+        "rejected": 4
+      },
+      "routed": {
+        "correct": 15,
+        "rejected": 11
+      }
+    },
+    "rows": [
+      {
+        "query": "EHR login frozen during admissions",
+        "expected": "SOP-001",
+        "original": "SOP-001",
+        "routed": "SOP-001"
+      },
+      {
+        "query": "Viewer window shows no PACS images after lunch",
+        "expected": "SOP-002",
+        "original": "SOP-002",
+        "routed": null
+      },
+      {
+        "query": "HL7 interface backlog at the new campus",
+        "expected": "SOP-003",
+        "original": "SOP-003",
+        "routed": "SOP-003"
+      },
+      {
+        "query": "Medication cabinet remains locked after a shift change",
+        "expected": "SOP-004",
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "ICU telemetry disconnected while nurse on duty",
+        "expected": "SOP-005",
+        "original": "SOP-005",
+        "routed": "SOP-005"
+      },
+      {
+        "query": "Imprivata badge reader failed after holiday",
+        "expected": "SOP-006",
+        "original": "SOP-006",
+        "routed": "SOP-006"
+      },
+      {
+        "query": "Laboratory analyzer appears stuck on sending results",
+        "expected": "SOP-007",
+        "original": "SOP-007",
+        "routed": "SOP-007"
+      },
+      {
+        "query": "Malware warning on the payroll workstation",
+        "expected": "SOP-008",
+        "original": "SOP-008",
+        "routed": "SOP-008"
+      },
+      {
+        "query": "Operating room display blank after conference",
+        "expected": "SOP-009",
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Misaligned wristband label printer after new paper",
+        "expected": "SOP-010",
+        "original": "SOP-010",
+        "routed": "SOP-010"
+      },
+      {
+        "query": "Telehealth audio echoes in virtual appointments",
+        "expected": "SOP-011",
+        "original": "SOP-011",
+        "routed": "SOP-011"
+      },
+      {
+        "query": "New VPN token won't pair offsite",
+        "expected": "SOP-012",
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Order set prints at the outpatient desk instead of ICU",
+        "expected": "SOP-013",
+        "original": "SOP-013",
+        "routed": "SOP-013"
+      },
+      {
+        "query": "Need backup restore checklist for database migration",
+        "expected": "SOP-014",
+        "original": "SOP-014",
+        "routed": "SOP-014"
+      },
+      {
+        "query": "Nurse call notification arrives three minutes late",
+        "expected": "SOP-015",
+        "original": "SOP-015",
+        "routed": "SOP-015"
+      },
+      {
+        "query": "OCR ingestion strips punctuation from scanned records",
+        "expected": "SOP-016",
+        "original": "SOP-016",
+        "routed": "SOP-016"
+      },
+      {
+        "query": "Where do I report a lost access badge",
+        "expected": null,
+        "original": "SOP-012",
+        "routed": "SOP-012"
+      },
+      {
+        "query": "Book an appointment in the radiology department",
+        "expected": null,
+        "original": "SOP-002",
+        "routed": "SOP-002"
+      },
+      {
+        "query": "Printer ink purchase request",
+        "expected": null,
+        "original": "SOP-010",
+        "routed": null
+      },
+      {
+        "query": "Where is the staff kitchen",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Need a copy of my laboratory invoice",
+        "expected": null,
+        "original": "SOP-007",
+        "routed": null
+      },
+      {
+        "query": "Pay for an online consultation",
+        "expected": null,
+        "original": "SOP-011",
+        "routed": "SOP-011"
+      },
+      {
+        "query": "Can I change my ward shift",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Does reception validate parking",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Order a sandwich for lunch",
+        "expected": null,
+        "original": "SOP-013",
+        "routed": null
+      },
+      {
+        "query": "ICU nurse vacancies",
+        "expected": null,
+        "original": "SOP-005",
+        "routed": null
+      },
+      {
+        "query": "Show me the operating room rota",
+        "expected": null,
+        "original": "SOP-009",
+        "routed": "SOP-009"
+      },
+      {
+        "query": "Is there a discount on camera rental",
+        "expected": null,
+        "original": "SOP-011",
+        "routed": null
+      },
+      {
+        "query": "What time does pharmacy open",
+        "expected": null,
+        "original": "SOP-004",
+        "routed": "SOP-004"
+      },
+      {
+        "query": "Which documents do I need for recruitment",
+        "expected": null,
+        "original": null,
+        "routed": null
+      },
+      {
+        "query": "Is the hospital hiring a database administrator",
+        "expected": null,
+        "original": "SOP-014",
+        "routed": null
+      },
+      {
+        "query": "Can I get a refund on my telehealth appointment",
+        "expected": null,
+        "original": "SOP-011",
+        "routed": null
+      }
+    ]
+  }
+}
