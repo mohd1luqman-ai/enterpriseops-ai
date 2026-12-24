@@ -4,11 +4,11 @@
 select{appearance:none;padding-right:35px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M2 3L8 9L14 3' fill='none' stroke='%2311695a' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center}summary{font-weight:600}header div{padding-block:36px}main{padding-top:20px}select{width:auto;text-overflow:ellipsis}a:hover{color:#36a88a}#case{width:100%}</style>
 <header><div><small>Dubai, UAE &nbsp; / &nbsp; Applied AI & machine learning</small><h1>Mohammed Luqman</h1><p>I build search and forecasting systems and test where they fail.</p><p>Dubai · MSc Applied AI &amp; Data Science, Middlesex University Dubai</p><nav><a href="https://github.com/mohd1luqman-ai">GitHub</a><a href="https://linkedin.com/in/mohdluqman04">LinkedIn</a><a href="https://github.com/mohd1luqman-ai/enterpriseops-ai/tree/main/portfolio-lab">Source code</a></nav></div></header>
 <main><article><small>CareDesk • Information retrieval</small><h2>When should a help desk decline a request?</h2>
-<p>I combined BM25 and TF-IDF results across 16 synthetic IT runbooks. Search ranked the right guide first for <strong>84 of 96</strong> supported requests. It also suggested guides for 11 of 24 unrelated requests.</p>
+<section><form id="search"><label for="q"><b>Try a sample IT request</b></label><br><input id="q" style="width:min(100%,460px)" required minlength=2 maxlength=180 value="PACS viewer error" autocomplete="off"> <button>Search guides</button></form>
+<div id="hits" aria-live="polite"></div><p class="muted">Search runs in your browser on 16 synthetic guides. Try “printer ink purchase request” to compare routing. Use fictional examples only.</p></section><p>I combined BM25 and TF-IDF results across 16 synthetic IT runbooks. Search ranked the right guide first for <strong>84 of 96</strong> supported requests. It also suggested guides for 11 of 24 unrelated requests.</p>
 <p>An experimental rule screens administrative requests before retrieval. Explore 32 further synthetic cases below. The rule rejected seven more unrelated requests and missed one valid request containing “lunch”.</p>
 <label for="case">Follow-up question</label><br><select id="case"></select><section id=answer aria-live=polite></section>
 <table><tr><th>Method</th><th>Correct guide</th><th>Correct rejection</th></tr><tr><td>Original</td><td>16 / 16</td><td>4 / 16</td></tr><tr><td>With routing</td><td>15 / 16</td><td>11 / 16</td></tr></table>
-<div id=live hidden><h3>Try the local search</h3><form><input aria-label="Sample query" required minlength=2 maxlength=180 value="PACS viewer error"><button>Search</button></form><p id=hits aria-live=polite></p></div>
 <p class=muted>These examples are author-created. The 120 stress cases informed the routing rules. The 32 follow-up cases were written separately. No clinical records or medical advice are involved.</p></article>
 <article><small>StrataChart • Time series</small><h2>Does a more complex forecast help?</h2><p>I compared four approaches on 1,056 historical monthly forecast targets. Each forecast used only earlier observations. Choose a period to see how the model rankings change.</p>
 <label for=period>Evaluation period &nbsp;</label><select id=period><option value=full>2000–2021</option><option>2000-2007</option><option>2008-2015</option><option>2016-2021</option></select>
@@ -29,5 +29,18 @@ el('interval').innerHTML=Object.values(data.market).map((s,i)=>names[i]+' &nbsp;
 
 }
 document.querySelectorAll('select').forEach(x=>x.onchange=render);el('case').value='1';render();
-if(['127.0.0.1','localhost'].includes(location.hostname)){el('live').hidden=false;document.querySelector('form').onsubmit=async e=>{e.preventDefault();const v=await(await fetch('/search?q='+encodeURIComponent(document.querySelector('input').value))).json();el('hits').textContent=v.matches.join(' • ')||'No matching guide'};}
+SEARCH_FUNCTION
+const model=SEARCH_MODEL;
+function lookup(){
+  const q=el('q').value;
+  const direct=retrieve(q,model,false), filtered=retrieve(q,model,true);
+  const title=ids=>ids.length?ids[0]+' · '+data.titles[ids[0]]:'No guide suggested';
+  el('hits').replaceChildren();
+  for(const [label,results] of [['Original search',direct],['With routing',filtered]]){
+    const p=document.createElement('p'),b=document.createElement('strong');
+    b.textContent=label+'  ';
+    p.append(b,title(results));el('hits').append(p);
+  }
+}
+el('search').onsubmit=e=>{e.preventDefault();lookup()};lookup();
 </script></html>
